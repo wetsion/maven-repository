@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>site.wetsion.framework</groupId>
+  <artifactId>spanner</artifactId>
+  <versioning>
+    <versions>
+      <version>1.0.0-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20250831134538</lastUpdated>
+  </versioning>
+</metadata>
